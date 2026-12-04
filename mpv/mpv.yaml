@@ -319,8 +319,8 @@ modules:
         sources:
           - type: git
             url: https://github.com/vcrhonek/hwdata.git
-            tag: v0.413
-            commit: 1cf7032160ad57e2eaad36c4f23eede1edd8203b
+            tag: v0.414
+            commit: bd71208464bc968670687bfd0fa1b70eaa833dae
             x-checker-data:
               type: git
               tag-pattern: ^v([\d.]+)$
@@ -359,8 +359,8 @@ modules:
         sources:
           - type: git
             url: https://github.com/google/shaderc.git
-            tag: v2026.4
-            commit: b64fd42c4a2a9d501c47aca5d3571f7673a5e9cc
+            tag: v2026.5
+            commit: a990be083b48bd2357fe0c2db553ca92ac125494
             x-checker-data:
               type: git
               tag-pattern: ^v(\d{4}\.\d{1,2})$
