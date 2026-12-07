@@ -228,8 +228,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/yt-dlp/yt-dlp.git
-        tag: 2026.11.23
-        commit: 6f73a8d1664a58cdef8c25f01ffb5ab9cf730408
+        tag: 2026.12.06
+        commit: 8e2116f51251506f0f041f089695a375b528ed4b
         x-checker-data:
           type: git
           tag-pattern: ^([\d.]+)$
