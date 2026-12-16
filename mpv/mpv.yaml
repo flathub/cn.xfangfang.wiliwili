@@ -366,24 +366,24 @@ modules:
               tag-pattern: ^v(\d{4}\.\d{1,2})$
           - type: git
             url: https://github.com/KhronosGroup/SPIRV-Headers.git
-            tag: vulkan-sdk-1.4.363.0
-            commit: 496543121ce6419f23d6fa5d7194ba66c36212d2
+            tag: vulkan-sdk-1.4.370.0
+            commit: fb1379425b16e58dcbdda7be0f8604a7f5cdce78
             dest: third_party/spirv-headers
             x-checker-data:
               type: git
               tag-pattern: ^vulkan-sdk-([\d.]+)$
           - type: git
             url: https://github.com/KhronosGroup/SPIRV-Tools.git
-            tag: vulkan-sdk-1.4.363.0
-            commit: ef96ed763b43b59b33b31b362f09a02b729fa1c9
+            tag: vulkan-sdk-1.4.370.0
+            commit: 340b4c41f92610d914abbf3754ba2354856a580f
             dest: third_party/spirv-tools
             x-checker-data:
               type: git
               tag-pattern: ^vulkan-sdk-([\d.]+)$
           - type: git
             url: https://github.com/KhronosGroup/glslang.git
-            tag: vulkan-sdk-1.4.363.0
-            commit: e1b562a8bed273a02f30b59b66a5d499793cede5
+            tag: vulkan-sdk-1.4.370.0
+            commit: d1af4663be4afac702c852479b233a93272165b9
             dest: third_party/glslang
             x-checker-data:
               type: git
